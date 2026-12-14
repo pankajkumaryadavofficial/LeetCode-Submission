@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0189-rotate-array) |
 | [0704-binary-search](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0867-transpose-matrix](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0867-transpose-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/1539-kth-missing-positive-number) |
 | [1748-sum-of-unique-elements](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/1748-sum-of-unique-elements) |
 ## Hash Table
@@ -71,4 +72,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0100-same-tree) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0867-transpose-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/pankajkumaryadavofficial/LeetCode-Submission/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
